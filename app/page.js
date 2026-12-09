@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 const issues = [
+    { id: 'issue-38', title: 'AWS Automated the Co-Sell Admin. So Who Gets the Humans?', date: '', preview: "AWS has made co-sell admin nearly free, so the scarce resources are AWS seller attention and how widely co-sell is spread across your own sales team, and 3PIs only survive as the governed, multi-cloud layer the agents run on." },
     { id: 'issue-37', title: 'Your Marketplace Problem Starts at Discovery, Not at Close', date: 'November 12, 2026', preview: "Marketplace success is decided at discovery, not at close: put it into MEDDPICC paper process, get clear on why you're on it, and build champion AEs one account at a time." },
     { id: 'issue-36', title: 'The Co-Sell Bar Just Went Up. That’s Your Opening.', date: 'October 29, 2026', preview: "AWS now grades co-sell at both ends, with an AI-scored ACE front door and PRM measuring consumption at the back, so the winners will use AI to make every submission specific at volume." },
     { id: 'issue-35', title: 'AWS Marketplace: What Good Looks Like in 2026', date: 'October 15, 2026', preview: "A seven-point guide to what a well-built AWS Marketplace listing looks like in 2026, from four calls to action and express private offers to Buy with AWS, and why each element matters for co-sell." },
